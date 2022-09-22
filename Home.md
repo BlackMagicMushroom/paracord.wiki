@@ -51,6 +51,10 @@ that can exist across multiple systems all exist in the appropriate .bash\_{X} f
 .bash\_aliases, et cetra). System specific .files should live in .local\_{X} files (e.g. .local\_env,
 .local\_aliases, et cetra). 
 
+## CONTRIBUTIONS
+
+More info coming soon...
+
 ## WEB INSTALL
 
 From the commandline execute the following commands (assumes you have git and curl installed).
